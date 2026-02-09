@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+app/.env
+tmdb.sqlite3
+app/logs/
+data/
