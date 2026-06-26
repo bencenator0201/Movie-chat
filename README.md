@@ -1,5 +1,7 @@
 ﻿# Movie Conversational API (TMDB 5000 + OpenAI API)
 
+ A simple FastAPI app that let's you talk with your movie data.
+
 ## Stack
 
 - Python 3.11+
